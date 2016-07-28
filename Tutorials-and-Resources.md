@@ -5,6 +5,7 @@ Postgres(PostgreSQL) is an open-source relational database. GeoDeepDive uses it 
 + [A beginner's guide to SQL](http://www.sohamkamani.com/blog/2016/07/07/a-beginners-guide-to-sql/?utm_content=bufferdef4e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) - A friendly introduction to SQL
 + [Postgres.app](http://postgresapp.com/) - The easiest way to install Postgres on OS X
 + [Postico](https://eggerapps.at/postico/) - A graphical client for Postgres on OS X
++ [Codecademy SQL course](https://www.codecademy.com/learn/learn-git) - A free three hour course that introduces SQL
 
 ## git
 git is an open-source distributed system for managing code versioning. Github is a hosted graphical interface for git repositories. GeoDeepDive uses git and Github for managing all code and also as a collaboration and communication tool.
@@ -14,6 +15,7 @@ git is an open-source distributed system for managing code versioning. Github is
 + [Try git](https://try.github.io/levels/1/challenges/1) - an interactive tutorial for git
 + [Github Hello World](https://guides.github.com/activities/hello-world/) - quick introduction to using git with github
 + [Introduction to git and github](https://github.com/paleobiodb/teachPaleobiology/blob/master/GitTutorial/gitTutorial.md) - A tutorial written by Andrew Zaffos for the Paleobiology class at the University of Wisconsin
++ [Codecademy git course](https://github.com/UW-Deepdive-Infrastructure/app-template/wiki/Tutorials-and-Resources) - a free two hour introduction to using git
 
 ## NLP
 NLP, or Natural Language Processing, is the automated processing and parsing of raw text into structured data. GeoDeepDive uses various versions of [Stanford CoreNLP](http://stanfordnlp.github.io/CoreNLP/) to parse all input texts.
