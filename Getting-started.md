@@ -28,7 +28,7 @@ for setting up the command line tools. Next, edit the file `credentials.yml` wit
 
 Finally, to create the database, run `make local_setup`. This will import the TSV files in the `input` directory into the new Postgres database.
 
-Once you have developed an application that does roughly what you intend it to do, edit the file `config.yml` with your information. For a description of the fields in that file, please see the [config page]().
+Once you have developed an application that does roughly what you intend it to do, edit the file `config.yml` with your information. For a description of the fields in that file, please see the [config page](https://github.com/UW-Deepdive-Infrastructure/app-template/wiki/Configuration-file).
 
 Send an email to <contact@geodeepdive.org> with a description of your application and link to your Github repository that contains your fork of `app-template`. We will then use your configuration file to cull the corpus to create an application-specific testing set that contains all the same data products found in the example data testing set. When it has been generated, we will provide you with a link to this data.
 
