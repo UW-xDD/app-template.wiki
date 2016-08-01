@@ -18,7 +18,7 @@ unzip -j example_input.zip -d ./input
 rm example_input.zip
 ````
 
-Using the various data products in the `input` folder, begin to develop your application. For a summary of what kind of data products are available, please see the [input types page](). Additionally, there is a very simple example application that can be found in the `example_app` directory of the app-template. **What this application does and what kind of output it creates is entirely up to you!**
+Using the various data products in the `input` folder, begin to develop your application. For a summary of what kind of data products are available, please see the [data products page](https://github.com/UW-Deepdive-Infrastructure/app-template/wiki/Data-products). Additionally, there is a very simple example application that can be found in the `example_app` directory of the app-template. **What this application does and what kind of output it creates is entirely up to you!**
 
 Once you have developed an application that does roughly what you intend it to do, edit the file `config.yml` with your information. For a description of the fields in that file, please see the [config page]().
 
