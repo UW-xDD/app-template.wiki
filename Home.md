@@ -26,7 +26,7 @@ Resources | Description
 --------- | ----------
 [Available data products](https://github.com/UW-Deepdive-Infrastructure/app-template/wiki/Data-products) | A list of the data products currently available.
 [Stanford NLP Poses Key](https://github.com/ItoErika/DeepDive/blob/master/PosesTable.md) | Definitions of the [Stanford NLP](http://nlp.stanford.edu/) parts of speech ("poses") abbreviations, which tag parts of speech in processed GeoDeepDive document sentences.
-[Stanford NLP Paths Key](https://github.com/ItoErika/DeepDive/blob/master/dep_paths.md#a-key-for-the-nlp-dep_paths-codes) | (Definitions of the [Stanford NLP](http://nlp.stanford.edu/) typed dependencies ("dep paths") abbreviations, which define the grammatical relationships of words in processed GeoDeepDive document sentences.
+[Stanford NLP Paths Key](https://github.com/ItoErika/DeepDive/blob/master/dep_paths.md#a-key-for-the-nlp-dep_paths-codes) | Definitions of the [Stanford NLP](http://nlp.stanford.edu/) typed dependencies ("dep paths") abbreviations, which define the grammatical relationships of words in processed GeoDeepDive document sentences.
 
 ### Tutorials and Demos
 The following are working demos, educational exercises, or tutorials about using GeoDeepDive or supporting software.
