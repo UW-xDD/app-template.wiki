@@ -33,7 +33,7 @@ The following are working demos, educational exercises, or tutorials about using
 
 Resources | Description
 --------- | ----------
-[Stromatolites Demo](https://github.com/jonhusson/gdd_demo#wrangling-text-data-from-geodeepdive) | An abbreviated demonstration of the Stromatolites Application. This python script searches for descriptions of [stromatolite](https://en.wikipedia.org/wiki/Stromatolite) occurrences in geologic literature.
+[Stromatolites Demo](https://github.com/jonhusson/gdd_demo#wrangling-text-data-from-geodeepdive) | An abbreviated demonstration of the stromatolites application (a full version is available [here](https://github.com/UW-Macrostrat/stromatolites_demo)). The demo searches for [stromatolite](https://en.wikipedia.org/wiki/Stromatolite) occurrences in the geologic literature, using a Python script and NLP data from five USGS Open Report documents (included). The search terms can be readily changed (i.e., ``mountain'', ``Mexico'') to show how this script can be used as a building block in any text-mining operation that utilizes data from the GeoDeepDive library.
 [ePANDDA Lab Exercise](https://github.com/paleobiodb/teachPaleobiology/blob/master/LabExercise15.md#introduction) | A lab exercise for the University of Wisconsin's [Quantitative Paleobiology](https://github.com/paleobiodb/teachPaleobiology#geoscience-541-paleobiology) course that covers basic text-mining and machine-learning in GeoDeepDive.
 [R Tutorial](https://github.com/aazaff/startLearn.R/blob/master/README.md) | Resources for developing basic R skills
 [Git Tutorial](/GitTutorial/gitTutorial.md) | Resources for developing git and GitHub skills.
