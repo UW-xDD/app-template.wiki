@@ -1,1 +1,1 @@
-Instructions for running the example application goes here
+Instructions for running the example application will be added soon.
