@@ -11,7 +11,7 @@ This wiki contains instructions, templates, demos, and educational materials for
 Basic information on GeoDeepDive goals, developers, and its underlying infrastructure can be found at [GeoDeepDive.org](https://www.geodeepdive.org).
 
 ## Application Template
-The application template provides a common set of conventions to get you started building applications with the GeoDeepDive infrastructure and is primarily intended to streamline interaction with collaborators. **It does not contain any logic for entity or data extraction, or any other functionality of [DeepDive](http://deepdive.stanford.edu)**. It is only an interface to an infrastructure that enables these sorts of activities.
+The application template provides a common set of conventions to get you started building applications with the GeoDeepDive infrastructure and is primarily intended to streamline interaction with collaborators. **It does not contain any logic for entity or data extraction, or any other functionality of [DeepDive](http://deepdive.stanford.edu)**. It is only an interface to a document library and processing infrastructure that can enable these sorts of activities.
 
 Resources | Description
 --------- | ----------
